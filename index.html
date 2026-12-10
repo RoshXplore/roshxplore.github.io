@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Roshan Sharma | RTL Design &amp; AI Hardware Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Roshan Sharma: VLSI graduate student working on RTL design for processors and AI hardware. M.Tech VLSI at IISc Bengaluru, B.Tech EE at IIT Goa.">
+<meta property="og:title" content="Roshan Sharma | RTL Design &amp; AI Hardware Portfolio">
+<meta property="og:description" content="RTL design, AI hardware and transistor-level circuit design.">
+<meta property="og:image" content="https://roshxplore.github.io/photo.jpg">
+<meta property="og:url" content="https://roshxplore.github.io/">
+<link rel="icon" href="photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work with polish: a premium portfolio for hiring managers in chip design
+   IDEA a silicon wafer under studio light: the object his work ends up on
+   PICTURE a large iridescent wafer, die grid and notch, bleeding off the right edge of the first screen
+   COLOUR graphite ground, warm white ink, thin-film violet-teal-gold used only for the wafer and key figures
+   TYPE Archivo wide 800 for display + Archivo for text
+   LAYOUT laptop: giant name and intro left, wafer cropped at right; phone: name, wafer band, intro, figures */
+:root{color-scheme:dark;--bg:#0d0e11;--bg2:#13151a;--ink:#f2f1ee;--soft:#9ea0a8;--line:#25272e;--v:#8b6cff;--t:#2ed3c6;--g:#e8c46a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Archivo,system-ui,sans-serif;font-stretch:100%;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(56px,8vw,120px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;letter-spacing:-.02em;line-height:1.02;font-stretch:118%}
+h2{font-size:clamp(34px,5vw,60px);font-weight:800}
+h3{font-size:clamp(20px,2vw,24px);font-weight:700;font-stretch:110%}
+.irid{background:linear-gradient(100deg,var(--v),var(--t) 55%,var(--g));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:16px max(5vw,16px,env(safe-area-inset-right,0px)) 16px max(5vw,16px,env(safe-area-inset-left,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap}
+.logo{font-weight:800;font-stretch:118%;font-size:17px;text-decoration:none;letter-spacing:-.01em}
+.links{display:flex;gap:clamp(16px,2.4vw,32px);flex-wrap:wrap;font-size:15px}
+.links a{text-decoration:none;color:var(--soft);transition:color .15s}
+.links a:hover{color:var(--ink)}
+header{position:relative;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:959px){.hero>.t{display:contents}.hero h1{order:1}.wafer{order:2}.hero .lede,.hero .btns,.hero .stats{order:3}.hero .lede{margin:0}.stats{margin-top:20px}}
+@media(min-width:960px){.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:min(calc(100svh - 70px),860px)}}
+.hero h1{font-size:clamp(52px,9vw,128px);font-weight:800;font-stretch:125%;line-height:.95}
+.lede{font-size:clamp(18px,1.7vw,21px);color:var(--soft);max-width:31em;margin:28px 0 34px}
+.lede b{color:var(--ink);font-weight:600}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px;transition:border-color .2s,background .2s,color .2s}
+.btn:hover{border-color:var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.main:hover{background:transparent;color:var(--ink)}
+.btn:focus-visible,.links a:focus-visible{outline:2px solid var(--t);outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px;margin-top:56px;max-width:620px}
+@media(min-width:560px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat{border-top:1px solid var(--line);padding-top:12px}
+.stat b{display:block;font-size:clamp(24px,2.4vw,30px);font-weight:800;font-stretch:115%;line-height:1.1;white-space:nowrap}
+.stat span{font-size:14px;color:var(--soft)}
+.wafer{position:relative;aspect-ratio:1/1;width:100%}
+@media(min-width:960px){.wafer{width:128%;margin-right:-28%}}
+@media(max-width:959px){.wafer{width:min(92vw,520px);margin:-8px auto -8px 4%}}
+.wafer svg{position:absolute;inset:0;width:100%;height:100%}
+.spin{transform-origin:50% 50%;animation:spin 160s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}html{scroll-behavior:auto}}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap;margin-bottom:48px}
+.head p{color:var(--soft);max-width:30em;margin:0}
+.item{display:grid;gap:10px 48px;padding:36px 0;border-top:1px solid var(--line);scroll-margin-top:90px;transition:background .2s}
+.item:last-child{border-bottom:1px solid var(--line)}
+@media(min-width:880px){.item{grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr) minmax(0,.7fr)}}
+.item .tag{font-size:14px;color:var(--soft);margin-top:8px}
+.item .what{font-size:17px;margin:0}
+.item .how{color:var(--soft);margin:10px 0 0}
+.item .link{display:inline-block;margin-top:14px;font-size:15px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+.item .link:hover{border-color:var(--ink)}
+.kv b{display:block;font-size:clamp(34px,3.6vw,48px);font-weight:800;font-stretch:115%;line-height:1;white-space:nowrap}
+.kv span{display:block;font-size:14px;color:var(--soft);margin-top:8px}
+@media(min-width:880px){.kv{text-align:right}}
+.alt{background:var(--bg2)}
+.grid3{display:grid;gap:clamp(36px,5vw,64px)}
+@media(min-width:900px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.col h2{font-size:clamp(26px,2.6vw,32px);margin-bottom:22px}
+.row{padding:18px 0;border-top:1px solid var(--line)}
+.row h3{font-size:18px;font-stretch:105%}
+.row .when{font-size:14px;color:var(--soft);margin-top:4px}
+.row p{margin:8px 0 0;color:var(--soft)}
+.skills{display:grid;gap:26px 48px}
+@media(min-width:760px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.skills h3{font-size:17px;margin-bottom:8px}
+.skills p{margin:0;color:var(--soft)}
+footer h2{font-size:clamp(44px,8vw,104px);font-stretch:125%}
+footer .mail{display:inline-block;margin-top:28px;font-size:clamp(20px,3vw,34px);font-weight:600;text-decoration:none;border-bottom:2px solid var(--line);padding-bottom:4px;overflow-wrap:anywhere}
+footer .mail:hover{border-color:var(--t)}
+footer .btns{margin-top:28px}
+.small{font-size:14px;color:var(--soft);margin-top:64px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;gap:10px}
+.logo img{width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:1px solid var(--line)}
+.bio{display:grid;gap:clamp(28px,5vw,72px);align-items:center}
+@media(min-width:820px){.bio{grid-template-columns:minmax(0,340px) minmax(0,1fr)}}
+.portrait{position:relative;max-width:340px}
+.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:4px}
+.portrait::after{content:"";position:absolute;inset:auto -14px -14px auto;width:60%;height:60%;border-right:2px solid;border-bottom:2px solid;border-image:linear-gradient(135deg,var(--v),var(--t),var(--g)) 1;pointer-events:none}
+.bio h2{margin-bottom:24px}
+.bio p{font-size:clamp(17px,1.5vw,19px);color:var(--soft);margin:0 0 18px;max-width:36em}
+.bio p b{color:var(--ink);font-weight:600}
+.item .acts{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.explore{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--ink);transition:background .2s,color .2s}
+.explore:hover{background:transparent;color:var(--ink)}
+.explore:focus-visible{outline:2px solid var(--t);outline-offset:3px}
+.item .acts .link{margin-top:0}
+.detail{position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
+.dbar{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:calc(env(safe-area-inset-top,0px) + 12px) max(5vw,16px,env(safe-area-inset-right,0px)) 12px max(5vw,16px,env(safe-area-inset-left,0px))}
+.dbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;font-weight:600;font-size:15px;color:var(--soft)}
+.back:hover{color:var(--ink)}
+.dhead p.sub2{font-size:15px;color:var(--soft);margin:0 0 18px}
+.dhead h2{font-size:clamp(38px,6vw,76px);font-stretch:122%;max-width:16ch}
+.dhead .lede{margin:22px 0 0;max-width:40em}
+.dstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px;margin-top:44px}
+@media(min-width:760px){.dstats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.dstats div{border-top:1px solid var(--line);padding-top:12px}
+.dstats b{display:block;font-size:clamp(24px,2.6vw,34px);font-weight:800;font-stretch:115%;line-height:1.1}
+.dstats span{font-size:14px;color:var(--soft)}
+.dsec{display:grid;gap:18px 56px;padding-block:44px;border-top:1px solid var(--line)}
+@media(min-width:900px){.dsec{grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr)}}
+.dsec h3{font-size:clamp(22px,2.2vw,28px)}
+@media(min-width:900px){.dsec>h3{position:sticky;top:92px;align-self:start}}
+.dsec p{margin:0 0 14px;color:var(--soft);max-width:44em}
+.dsec p b{color:var(--ink);font-weight:600}
+.steps{margin:0;padding:0;list-style:none;display:grid;gap:14px;max-width:46em}
+.steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;color:var(--soft)}
+.steps li::before{content:"";width:10px;height:10px;margin-top:8px;border-radius:50%;background:linear-gradient(135deg,var(--v),var(--t))}
+.steps b{color:var(--ink);font-weight:600}
+.figs{display:grid;gap:22px}
+@media(min-width:900px){.figs.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+figure{margin:0}
+.plate{display:block;background:#fff;border-radius:4px;padding:clamp(8px,1.4vw,16px);text-decoration:none}
+.plate img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.5}
+.spec{width:100%;border-collapse:collapse;font-size:15px}
+.spec th,.spec td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.spec th{font-weight:500;color:var(--soft);width:42%;padding-right:16px}
+.spec td{font-weight:600}
+.dnav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:36px 8px;border-top:1px solid var(--line)}
+.dnav a{text-decoration:none;font-weight:600;max-width:48%}
+.dnav a span{display:block;font-size:14px;color:var(--soft);font-weight:400}
+.dnav a:last-child{text-align:right;margin-left:auto}
+.qd{background:var(--bg2);border:1px solid var(--line);border-radius:4px;padding:16px}
+.qd svg{display:block;width:100%;height:auto}
+body.lock{overflow:hidden}
+</style>
+</head>
+<body>
+
+
+<nav><div class="wrap">
+  <a class="logo" href="#top"><img src="photo.jpg" alt="">Roshan Sharma</a>
+  <div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#background">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a href="resume.pdf">Résumé</a></div>
+</div></nav>
+
+<header class="band" id="top"><div class="wrap hero">
+  <div class="t">
+    <h1>Roshan<br><span class="irid">Sharma</span></h1>
+    <p class="lede">VLSI graduate student focused on RTL design and microarchitecture. My work spans <b>processors and AI hardware</b> at RTL, and transistor-level circuit design and layout in 45 nm. M.Tech in Microelectronics &amp; VLSI at IISc Bengaluru; B.Tech in Electrical Engineering, IIT Goa.</p>
+    <div class="btns">
+      <a class="btn main" href="#work">Selected work</a>
+      <a class="btn" href="resume.pdf">Résumé</a>
+      <a class="btn" href="https://github.com/RoshXplore">GitHub</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>8.93</b><span>CGPA, IIT Goa</span></div>
+      <div class="stat"><b>6</b><span>projects</span></div>
+      <div class="stat"><b>1</b><span>conference paper</span></div>
+      <div class="stat"><b>45 nm</b><span>custom layout</span></div>
+    </div>
+  </div>
+  <div class="wafer" id="wafer" aria-hidden="true"></div>
+</div></header>
+
+<section class="band alt" id="about"><div class="wrap bio">
+  <div class="portrait"><img src="photo.jpg" alt="Portrait of Roshan Sharma"></div>
+  <div>
+    <h2>About</h2>
+    <p>I started out in embedded systems, writing the flight software for a quadcopter on an STM32. Working within a microcontroller's fixed architecture made me want to design the hardware itself.</p>
+    <p>Since then I've built a <b>pipelined RISC-V processor</b>, a <b>GRU neural-network equaliser</b> with on-chip training on an FPGA, a streaming CNN datapath, and, at IISc with a teammate, a <b>transistor-level supply-droop sensor</b> in 45 nm, including its full-custom layout. What I enjoy most is the trade-off at the heart of it: making hardware faster without wasting power or area.</p>
+    <p>I'm now looking for a full-time role in RTL design and microarchitecture, ideally on processors or AI hardware.</p>
+  </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="head"><h2>Selected work</h2><p>Six projects across processors, AI hardware, verification, circuit design and embedded systems, each with its measured result.</p></div>
+  <div id="projects"></div>
+</div></section>
+
+<section class="band alt" id="background"><div class="wrap grid3">
+  <div class="col">
+    <h2>Experience</h2>
+    <div class="row"><h3>Velankani Information Systems</h3><div class="when">Hardware Design Intern · Dec 2025 – Jun 2026</div>
+      <p>Power-electronics R&amp;D on motor drives: schematics and control logic for an SRM servo drive and a variable-frequency drive with a PFC stage. A BJT-based passive Miller clamp cut switching losses by 50%.</p></div>
+  </div>
+  <div class="col">
+    <h2>Education</h2>
+    <div class="row"><h3>Indian Institute of Science</h3><div class="when">M.Tech, Microelectronics &amp; VLSI · 2026 – present</div></div>
+    <div class="row"><h3>IIT Goa</h3><div class="when">B.Tech, Electrical Engineering · 2022 – 2026</div><p>CGPA 8.93. A+ Analog IC Design, A Digital IC Design.</p></div>
+  </div>
+  <div class="col">
+    <h2>Recognition</h2>
+    <div class="row"><h3>ASME IMECE India 2026</h3><div class="when">K. S. Ramani, R. Sharma and P. Gupta</div><p>Feedforward tracking control of planar cable-driven parallel robots using a filtered B-splines approach.</p></div>
+    <div class="row"><h3>Leadership</h3><p>Head of the Electronics &amp; Robotics Club, IIT Goa, which I revived after a long pause. One of 60 students selected nationally for IIT Hyderabad's semiconductor manufacturing workshop. Team lead, ISRO InSpace CanSat 2024–25, qualified Phase 1.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <div class="head"><h2>Toolkit</h2></div>
+  <div class="skills">
+    <div><h3>Design</h3><p>Verilog, SystemVerilog, microarchitecture, pipelining, clock domain crossing, neural-network hardware</p></div>
+    <div><h3>Verification</h3><p>SystemVerilog assertions, UVM-style testbenches, functional coverage, golden-model comparison</p></div>
+    <div><h3>Tools</h3><p>Cadence Virtuoso, Quartus Prime, Vivado, ModelSim, LTSpice, OrCAD, Git</p></div>
+    <div><h3>Software</h3><p>C, C++, Python, PyTorch, MATLAB, embedded C on STM32, Linux</p></div>
+  </div>
+</div></section>
+
+<footer class="band alt" id="contact"><div class="wrap">
+  <h2>Let's <span class="irid">talk</span></h2>
+  <p class="lede" style="margin-bottom:0">Open to full-time roles in RTL design, microarchitecture and AI hardware.</p>
+  <a class="mail" href="mailto:roshansharma@iisc.ac.in">roshansharma@iisc.ac.in</a>
+  <div class="btns"><a class="btn" href="https://www.linkedin.com/in/roshan-sharma23">LinkedIn</a><a class="btn" href="https://github.com/RoshXplore">GitHub</a><a class="btn" href="resume.pdf">Résumé</a></div>
+  <div class="small"><span>© 2026 Roshan Sharma</span><span>Bengaluru, India</span></div>
+</div></footer>
+
+<section class="detail" id="detail" hidden aria-live="polite"></section>
+
+<script>
+{
+const P=[
+ {id:"droop",t:"Supply-droop detector",tag:"45 nm · Cadence Virtuoso · IISc",w:"A sensor that tells a chip within nanoseconds when its supply voltage sags, so it can respond before errors occur.",h:"Delay-line time-to-digital converter with a self-calibrating reference and process–temperature trim. Full-custom, DRC/LVS-clean layout at 233 µW; detection across corners rose from 2 to 32 of 36.",k:"1.57 ns",ks:"to flag a 50 mV droop",u:"",
+  sub:"IISc Digital VLSI course project · team of two, with Akshat Arora",
+  long:"A fully digital supply-voltage droop detector with a process-trimmed delay line and a self-captured reference, designed at transistor level in 45 nm.",
+  stats:[["1.574 ns","latency, 50 mV droop"],["30 mV","smallest droop detected, nominal corner"],["233 µW","average power at 500 MHz"],["2075 µm²","layout area"]],
+  why:["When many circuits on a chip switch at once, the supply voltage dips for a few nanoseconds. Logic slows down during the dip, and paths that normally meet timing can fail.","A droop detector has to notice that dip within about a clock cycle, so the chip can react, for example by slowing its clock, before errors occur. It also has to work the same way across manufacturing variation and temperature, which is where simple designs fail."],
+  how:[["Measure delay with a delay line.","Each clock edge is launched into a line of 30 trimmed delay cells. A lower supply makes every cell slower, so the edge travels fewer cells before the next capture edge."],["Read the result as a thermometer code.","Eleven flip-flops sample taps 15–25 on the opposite clock edge. The number of ones is a digital reading of the supply voltage."],["Trim out process and temperature.","A replica line of 10 MOS-RC cells measures how fast this particular chip is running and sets a 2-bit trim code for the main line."],["Compare against a self-captured reference.","After calibration, a sequencer stores the code measured at the nominal supply. A compare and AND tree raises DROOP FLAG as soon as any tap is lost relative to that reference."]],
+  figs:[["droop-block.png","Block diagram. Step 1: the replica line sets the trim code of the main delay line. Step 2: the sequencer stores the sampled code as a reference, and the compare tree flags any tap lost relative to it.",1],["droop-waveforms.png","Post-layout transient simulation at TT, 27 °C. Top: supply droops from 0 to 120 mV. Middle: clock. Bottom: the flag stays low for a 25 mV droop and rises for 30 mV.",0],["droop-transfer.png","Transfer characteristic: thermometer code versus peak droop. One code step every 43–45 mV, giving a resolution of 46.7 mV per step.",0],["droop-layout.png","Full-custom layout with manual placement and routing: 2074.9 µm², about 45.5 × 45.5 µm, DRC and LVS clean.",1],["droop-schematic.png","Top-level schematic in GPDK045: replica line and calibration flip-flops, 30-stage main delay line, sampling and reference flip-flops, compare logic and sequencer.",1]],
+  spec:[["Process","GPDK045, 45 nm CMOS, 1.0 V"],["Clock","500 MHz"],["Delay line","30 trimmed cells, taps 15–25 sampled"],["Detection latency","1.574 ns for a 50 mV droop (onset to flag); up to about 3.6 ns if the droop starts later in the cycle"],["Clock-to-flag delay","568.9 ps"],["Resolution","46.7 mV per code step"],["Minimum detectable droop","30 mV"],["Linearity","|DNL| and |INL| 0.29 LSB"],["Average power","233.0 µW"],["Energy per cycle","466.1 fJ"],["Leakage","27.99 nW"],["Layout area","2074.879 µm²"],["PVT coverage","50 mV droop detected at 32 of 36 corners"],["Monte Carlo latency","mean 1.570 ns, σ 65.5 ps (11 runs)"]]},
+ {id:"gru",t:"GRU neural-network equaliser on FPGA",tag:"Verilog · Intel FPGA · B.Tech project",w:"A GRU recurrent neural network in Verilog that equalises a distorted QPSK channel, with training by backpropagation through time implemented in hardware.",h:"Serialised FP32 datapath implementing backpropagation through time, LUT-based activations and gradient clipping. Training error fell from 0.893 to 0.009 in 50 epochs.",k:"99.86%",ks:"symbol accuracy on hardware",u:"https://github.com/RoshXplore/GRU-RNN-Equalizer-for-FPGA",
+  sub:"B.Tech project, IIT Goa · supervised by Dr. Nandakumar Nambath",
+  long:"A GRU recurrent neural network that equalises a QPSK communication channel, written in Verilog, including on-chip training by backpropagation through time.",
+  stats:[["99.86%","QPSK accuracy on the FPGA"],["0.893 → 0.009","MSE in 50 epochs, RTL"],["0.97 → 0.19","loss in 200 epochs, on FPGA"],["FP32","IEEE-754 arithmetic"]],
+  why:["Communication channels add noise, distortion and inter-symbol interference, where each received symbol is smeared into the next. Classic equalisers struggle when the channel is non-linear or changes over time.","A GRU keeps a hidden state that acts as memory across symbols, so it can learn and undo that smearing. Implementing training in hardware, not just inference, allows the equaliser to adapt its weights on the FPGA."],
+  how:[["Run the GRU in hardware.","Each time step computes the reset gate, update gate, candidate state and new hidden state, followed by a linear layer that predicts the I and Q components."],["Save area by serialising.","Instead of many floating-point units in parallel, one multiplier and one adder are reused under FSM control. Sigmoid and tanh come from a 4096-entry lookup table."],["Train with backpropagation through time.","A training controller caches the gate values of the forward pass, walks back through the time steps to compute gradients, clips them to prevent blow-ups and applies SGD weight updates."],["Validate in three stages.","A Python model sets the reference, RTL simulation checks the training equations, and the Intel DE10-Lite board confirms inference and on-chip learning."]],
+  figs:[["gru-block.png","Top-level architecture: the forward pass through serialised GRU cells and a linear layer, and the training path that computes the loss, gradients and weight updates.",1],["gru-flow.png","Hardware training flowchart run by the controller: forward pass, gate-state caching, backpropagation through time and SGD updates, repeated until convergence.",1],["gru-rtl-loss.png","RTL simulation of the full training loop: loss over a 200-epoch run, from 0.96 to 0.02.",0],["gru-fpga-loss.png","On-chip training on the Intel DE10-Lite FPGA: loss falls from 0.97 to about 0.19 over 200 epochs, with oscillations.",0],["gru-fpga-const.png","QPSK constellation from FPGA inference using Python-exported weights: predictions cluster on the ideal points.",0],["gru-py-const.png","Reference: constellation from the trained Python model.",0],["gru-py-mse.png","Python model: training and validation MSE, converging within about 25 epochs.",0]],
+  spec:[["Board","Intel DE10-Lite FPGA"],["Arithmetic","IEEE-754 single precision add, subtract, multiply"],["Architecture","Serialised datapath, reused multiply-accumulate, FSM scheduling"],["Activations","Sigmoid and tanh from a 4096-entry LUT"],["Training","Backpropagation through time, SGD, gradient clipping"],["Modulation","QPSK (phase 2); BPSK with fixed-point arithmetic (phase 1)"],["FPGA inference","MSE ≈ 0.001373, accuracy ≈ 99.86%"],["Note","Some internal RTL modules are kept out of the public repository"]]},
+ {id:"cnn",t:"Streaming CNN datapath",tag:"Verilog · PyTorch",w:"A streaming hardware pipeline for the core operations of a convolutional neural network: convolution, activation and pooling.",h:"A line buffer feeds nine multiply-accumulate units working in parallel, followed by Leaky ReLU and max pooling, checked pixel by pixel against PyTorch.",k:"99.95%",ks:"agreement with PyTorch",u:"https://github.com/RoshXplore/tiny-yolo-hardware-accelerator",
+  sub:"Personal project · Verilog RTL verified against a PyTorch golden model",
+  long:"The building blocks of networks like Tiny-YOLO, implemented as a pipelined hardware datapath that processes an image as a continuous stream of pixels.",
+  stats:[["99.95%","pixel accuracy"],["3842 / 3844","pixels matched"],["0.9995","active-feature IoU"],["9","parallel multiply-accumulates"]],
+  why:["Convolutions dominate the work in a convolutional neural network. A CPU computes them one step at a time; hardware can process every incoming pixel while earlier stages are still working on previous ones.","The goal was to build that streaming datapath in Verilog and prove it produces the same feature map as the software model."],
+  how:[["Build sliding windows with a line buffer.","Pixels arrive one at a time. The buffer stores the previous rows and outputs a complete 3×3 neighbourhood every cycle, with no repeated memory reads."],["Convolve in parallel.","The convolution core multiplies all nine pixels by their weights at once and sums them."],["Activate and pool.","Leaky ReLU keeps a scaled version of negative values, using shifts instead of a multiplier. A 2×2 max-pooling stage then halves each dimension."],["Verify against PyTorch.","Outputs written to RAM are compared with the PyTorch feature map by a Python script."]],
+  trio:[["cnn-input.png","64×64 input image"],["cnn-expected.png","Expected output (PyTorch)"],["cnn-rtl.png","RTL output (Verilog)"]],
+  trioCap:"The two mismatched pixels sit at the very start of the output, during the first clock cycles while the pipeline fills.",
+  figs:[],
+  spec:[["Input","64 × 64 image, streamed pixel by pixel"],["Convolution","3×3 kernel, 9 parallel multiply-accumulates"],["Activation","Leaky ReLU, shift-based negative slope"],["Pooling","2×2 max pooling"],["Verification","ModelSim simulation, Python/PyTorch comparison"],["Next steps","Multi-channel and multi-layer support, AXI-Stream interface, FPGA deployment, fixed-point optimisation"]]},
+ {id:"riscv",t:"Pipelined RISC-V core",tag:"Verilog · RV32I subset · ModelSim",w:"A five-stage processor that executes a subset of the RISC-V instruction set, with five instructions in flight at once.",h:"Full forwarding paths, load-use hazard detection, stall control and branch flushing, verified cycle by cycle in simulation.",k:"5-stage",ks:"pipeline with forwarding",u:"https://github.com/RoshXplore/riscv-pipelined-processor",
+  sub:"Personal project · synthesisable Verilog, verified in ModelSim",
+  long:"A classic five-stage RISC pipeline with data forwarding, load-use hazard detection and branch handling, written as modular, synthesisable Verilog.",
+  stats:[["5","pipeline stages"],["2","forwarding paths"],["1 cycle","load-use stall"],["Quartus","synthesised RTL view"]],
+  why:["A pipeline lets several instructions be in progress at once, like an assembly line. The hard part is the hazards: an instruction may need a result that an earlier instruction has not written back yet, or a branch may make already-fetched instructions wrong.","This core handles those cases in hardware, so programs run correctly without software inserting delays."],
+  how:[["Five stages.","Fetch, decode and register read, execute, memory access and write-back, separated by pipeline registers."],["Forward results early.","Operands come straight from the EX/MEM or MEM/WB stage when a later instruction needs them, instead of waiting for write-back."],["Stall on load-use hazards.","If an instruction needs data a load has not fetched yet, fetch and decode pause for one cycle and a bubble enters execute."],["Flush on taken branches.","Branches resolve in execute. When taken, the PC jumps to the target and the instruction already fetched is flushed."]],
+  figs:[["rv-pipeline.jpg","Pipeline diagram: stage boundaries, the main datapath blocks, forwarding paths and control signals travelling through the pipeline registers.",1],["rv-forwarding.png","Forwarding in simulation. forwardA and forwardB show 00 for no forwarding, 01 from MEM/WB and 10 from EX/MEM.",1],["rv-loaduse.png","Load-use hazard detection: the hazard signal stalls fetch and decode for one cycle.",1],["rv-branch.jpg","Branch handling across the pipeline in simulation.",1],["rv-netlist.png","Synthesised RTL view from Quartus, confirming the hazard and forwarding units are real hardware.",0]],
+  spec:[["Instructions","ADD, SUB, ADDI, LW, SW, BEQ, BNE, BLT, BGE"],["Immediate formats","I, S, B, U, J"],["Forwarding","EX/MEM → EX and MEM/WB → EX"],["Load-use hazard","1-cycle stall with bubble"],["Branches","Resolved in EX, IF/ID flushed when taken"],["Tools","ModelSim, Quartus Prime"]]},
+ {id:"fifo",t:"Clock-crossing FIFO",tag:"Verilog · SystemVerilog · SVA",w:"A buffer that moves data safely between two independent clock domains, a classic source of hard-to-find silicon bugs.",h:"Paired with a class-based SystemVerilog environment of drivers, monitors, a scoreboard and a reference model, plus assertion-based checks.",k:"100%",ks:"functional coverage",u:"https://github.com/RoshXplore/Design-of-Async-FIFO-with-UVM-Style-Verification",
+  sub:"Personal project · design and verification built from scratch",
+  long:"A parameterised asynchronous FIFO for safe clock domain crossing, verified by a class-based SystemVerilog environment with assertions and functional coverage.",
+  stats:[["820 / 0","transactions passed / failed"],["100%","coverage, both domains"],["64 × 32","depth × width (bits)"],["0","assertion violations"]],
+  why:["When data passes between two parts of a chip running on unrelated clocks, a signal can be sampled mid-change and settle to the wrong value. These bugs are rare, timing-dependent and hard to find in simulation.","The design has to cross domains safely, and the verification has to prove it under bursts, full and empty conditions and simultaneous traffic."],
+  how:[["Gray-code pointers.","Read and write pointers are converted to Gray code before crossing, so only one bit changes at a time."],["Two-stage synchronisers.","Each pointer passes through two flip-flops in the destination domain to settle metastability."],["Safe flags.","Empty is computed in the read domain and full in the write domain, including the wrap-around case."],["Independent verification.","Separate drivers and monitors per domain, a queue-based reference model, a scoreboard, SVA checks for writes when full and reads when empty, and coverage of flags, bursts and their crosses."]],
+  figs:[["fifo-env.png","Verification environment: independent read and write domains, SVA checks and the transaction flow to the reference model and scoreboard.",0],["fifo-result.png","Final scoreboard: 820 transactions passed, none failed, with 100% coverage in both domains.",0],["fifo-wave.png","Simulation waveform of the FIFO under concurrent read and write traffic.",1]],
+  spec:[["Depth × width","64 × 32 bits (parameterised)"],["CDC technique","Gray-code pointers, 2-flop synchronisers"],["Tests","Sanity, fill and drain, concurrent traffic, slow writer, burst into a full FIFO"],["Checks","Scoreboard against reference model, SVA protocol assertions"],["Coverage","Full, empty, bursts and crosses: 100% in both domains"],["Simulator","EDA Playground"]]},
+ {id:"quad",t:"Quadcopter flight firmware",tag:"Embedded C · STM32 · 2024",w:"Flight firmware for a quadcopter built in summer 2024, running on an STM32 microcontroller.",h:"IMU over I2C and SPI, Kalman-filtered sensor data, radio receiver decoding and PWM motor control.",k:"STM32",ks:"firmware in embedded C",u:"",
+  sub:"Personal project · summer 2024",
+  long:"Firmware for a quadcopter on an STM32 microcontroller, from reading the motion sensor to driving the four motors.",
+  stats:[["STM32","microcontroller, HAL"],["I2C + SPI","sensor interfaces"],["Kalman","sensor filtering"],["4 × PWM","motor outputs"]],
+  why:["A quadcopter only stays level if its controller reads its motion sensor many times a second, cleans up the noisy readings and adjusts all four motors continuously.","I wrote that firmware myself, which is what first got me interested in the hardware underneath it."],
+  how:[["Read the IMU.","Accelerometer and gyroscope data over I2C and SPI using the STM32 HAL."],["Filter the readings.","A Kalman filter combines the sensors into a clean, stable estimate."],["Take pilot commands.","Decode the signals from an off-the-shelf radio receiver."],["Drive the motors.","Generate PWM signals from the microcontroller timers for the four motors."]],
+  diagram:true,figs:[],
+  spec:[["Microcontroller","STM32, programmed in C with HAL"],["Sensors","IMU over I2C and SPI"],["Filtering","Kalman filter"],["Control input","Off-the-shelf RF transmitter and receiver"],["Outputs","PWM to the four motors"]]}
+];
+const esc=x=>String(x);
+document.getElementById("projects").innerHTML=P.map(p=>`<article class="item" id="${p.id}"><div><h3>${p.t}</h3><div class="tag">${p.tag}</div></div><div><p class="what">${p.w}</p><p class="how">${p.h}</p><div class="acts"><a class="explore" href="#p-${p.id}">Explore project <span aria-hidden="true">→</span></a>${p.u?`<a class="link" href="${p.u}">Source on GitHub</a>`:""}</div></div><div class="kv"><b class="irid">${p.k}</b><span>${p.ks}</span></div></article>`).join("");
+
+const quadSVG=`<svg viewBox="0 0 760 250" role="img" aria-label="Firmware data flow from sensors and radio receiver through the STM32 to the motors"><defs><linearGradient id="qg" x1="0" x2="1"><stop offset="0" stop-color="#8b6cff"/><stop offset="1" stop-color="#2ed3c6"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9ea0a8"/></marker></defs>
+<g font-family="Archivo,sans-serif" font-size="15" fill="#f2f1ee">
+<rect x="10" y="30" width="170" height="70" rx="4" fill="none" stroke="#3a3d47"/><text x="95" y="62" text-anchor="middle" font-weight="700">IMU sensor</text><text x="95" y="84" text-anchor="middle" fill="#9ea0a8" font-size="13">accel + gyro</text>
+<rect x="10" y="150" width="170" height="70" rx="4" fill="none" stroke="#3a3d47"/><text x="95" y="182" text-anchor="middle" font-weight="700">RF receiver</text><text x="95" y="204" text-anchor="middle" fill="#9ea0a8" font-size="13">pilot commands</text>
+<rect x="270" y="20" width="250" height="210" rx="6" fill="none" stroke="url(#qg)" stroke-width="2"/><text x="395" y="52" text-anchor="middle" font-weight="800">STM32 firmware</text>
+<rect x="295" y="72" width="200" height="40" rx="3" fill="#1b1e25"/><text x="395" y="97" text-anchor="middle" font-size="14">I2C / SPI drivers (HAL)</text>
+<rect x="295" y="122" width="200" height="40" rx="3" fill="#1b1e25"/><text x="395" y="147" text-anchor="middle" font-size="14">Kalman filter</text>
+<rect x="295" y="172" width="200" height="40" rx="3" fill="#1b1e25"/><text x="395" y="197" text-anchor="middle" font-size="14">Command decode + PWM</text>
+<rect x="600" y="85" width="150" height="80" rx="4" fill="none" stroke="#3a3d47"/><text x="675" y="120" text-anchor="middle" font-weight="700">4 motors</text><text x="675" y="142" text-anchor="middle" fill="#9ea0a8" font-size="13">PWM outputs</text>
+</g><g stroke="#9ea0a8" stroke-width="1.6" fill="none" marker-end="url(#ar)"><path d="M180 65H290"/><path d="M180 185H290"/><path d="M520 125H596"/></g></svg>`;
+
+const D=document.getElementById("detail");
+const fig=([f,c,w])=>`<figure${w?' style="grid-column:1/-1"':""}><a class="plate" href="${f}"><img src="${f}" alt="${c}" loading="lazy"></a><figcaption>${c}</figcaption></figure>`;
+const render=p=>{const i=P.indexOf(p),pr=P[(i+P.length-1)%P.length],nx=P[(i+1)%P.length];
+ return `<div class="dbar"><div class="wrap"><a class="back" href="#work">← All projects</a>${p.u?`<a class="btn" href="${p.u}">Source on GitHub</a>`:""}</div></div>
+ <div class="band"><div class="wrap">
+  <div class="dhead"><p class="sub2">${p.sub}</p><h2>${p.t}</h2><p class="lede">${p.long}</p>
+   <div class="dstats">${p.stats.map(([a,b])=>`<div><b class="irid">${a}</b><span>${b}</span></div>`).join("")}</div></div>
+  <div class="dsec" style="margin-top:56px"><h3>Why it matters</h3><div>${p.why.map(x=>`<p>${x}</p>`).join("")}</div></div>
+  <div class="dsec"><h3>How it works</h3><div><ol class="steps">${p.how.map(([a,b])=>`<li><span><b>${a}</b> ${b}</span></li>`).join("")}</ol>${p.diagram?`<div class="qd" style="margin-top:26px">${quadSVG}</div>`:""}</div></div>
+  ${p.trio?`<div class="dsec"><h3>Results</h3><div><div class="trio">${p.trio.map(([f,c])=>`<figure><a class="plate" href="${f}"><img src="${f}" alt="${c}" loading="lazy" style="image-rendering:pixelated"></a><figcaption>${c}</figcaption></figure>`).join("")}</div><p style="margin-top:16px">${p.trioCap}</p></div></div>`:""}
+  ${p.figs.length?`<div class="dsec"><h3>${p.trio?"More figures":"Diagrams and results"}</h3><div class="figs two">${p.figs.map(fig).join("")}</div></div>`:""}
+  <div class="dsec"><h3>Specifications</h3><div style="overflow-x:auto"><table class="spec"><tbody>${p.spec.map(([a,b])=>`<tr><th>${a}</th><td>${b}</td></tr>`).join("")}</tbody></table></div></div>
+  <div class="dnav"><a href="#p-${pr.id}"><span>Previous</span>${pr.t}</a><a href="#p-${nx.id}"><span>Next</span>${nx.t}</a></div>
+ </div></div>`;};
+let lastRow=null;
+const route=()=>{const h=location.hash.slice(1);const p=h.startsWith("p-")&&P.find(x=>"p-"+x.id==h);
+ if(p){D.innerHTML=render(p);D.hidden=false;D.scrollTop=0;document.body.classList.add("lock");lastRow=p.id;document.title=p.t+" · Roshan Sharma";}
+ else if(!D.hidden){D.hidden=true;D.innerHTML="";document.body.classList.remove("lock");document.title="Roshan Sharma";if(h=="work"&&lastRow){const r=document.getElementById(lastRow);r&&r.scrollIntoView({block:"center"});}}};
+addEventListener("hashchange",route);route();
+addEventListener("keydown",e=>{if(e.key=="Escape"&&!D.hidden)location.hash="work";});
+
+
+const el=document.getElementById("wafer");
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const S=1000,c=S/2,R=470,d=58,gap=5;
+let dies="";const hot=[[-1,-2],[1,-1],[-2,1],[2,1],[0,2],[3,-2]];
+for(let i=-9;i<=8;i++)for(let j=-9;j<=8;j++){
+ const x=c+i*d,y=c+j*d,corners=[[x,y],[x+d,y],[x,y+d],[x+d,y+d]];
+ if(corners.every(([a,b])=>Math.hypot(a-c,b-c)<R-14)){
+  const h=hot.some(([p,q])=>p==i&&q==j);
+  dies+=`<rect x="${x+gap/2}" y="${y+gap/2}" width="${d-gap}" height="${d-gap}" fill="url(#film)" opacity="${h?1:(.42+rnd()*.38).toFixed(2)}"${h?' stroke="#f2f1ee" stroke-width="2"':""}/>`;
+  if(!h&&rnd()>.55)dies+=`<rect x="${x+gap/2+10}" y="${y+gap/2+10}" width="${d-gap-20}" height="${(d-gap-20)/2}" fill="#0d0e11" opacity=".22"/>`;
+ }}
+el.innerHTML=`<svg viewBox="0 0 ${S} ${S}" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="film" gradientUnits="userSpaceOnUse" x1="80" y1="120" x2="920" y2="880"><stop offset="0" stop-color="#8b6cff"/><stop offset=".35" stop-color="#3b6df0"/><stop offset=".6" stop-color="#2ed3c6"/><stop offset=".85" stop-color="#e8c46a"/><stop offset="1" stop-color="#d9775b"/></linearGradient>
+<radialGradient id="base" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#2a2d36"/><stop offset="1" stop-color="#111217"/></radialGradient>
+<radialGradient id="sheen" cx=".32" cy=".26" r=".6"><stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<clipPath id="disc"><circle cx="${c}" cy="${c}" r="${R}"/></clipPath></defs>
+<g class="spin"><circle cx="${c}" cy="${c}" r="${R}" fill="url(#base)" stroke="#3a3d47" stroke-width="2"/>
+<g clip-path="url(#disc)">${dies}</g>
+<path d="M${c-16} ${c+R+1} a16 16 0 0 1 32 0z" fill="#0d0e11"/></g>
+<circle cx="${c}" cy="${c}" r="${R}" fill="url(#sheen)"/>
+<circle cx="${c}" cy="${c}" r="${R+18}" fill="none" stroke="#25272e" stroke-width="1.5"/></svg>`;
+}
+</script>
+
+</body>
+</html>
